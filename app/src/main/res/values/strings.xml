@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">表情包制作</string>
+    <string name="app_title">表情包 GIF 制作器</string>
+    <string name="image_preview_desc">图片预览</string>
+    <string name="top_text_hint">顶部文字</string>
+    <string name="bottom_text_hint">底部文字</string>
+    <string name="select_image">选择图片</string>
+    <string name="generate_gif">生成 GIF</string>
+    <string name="share_wechat">分享到微信</string>
+    <string name="status_select_first">请先选择一张图片</string>
+    <string name="status_generating">正在生成 GIF...</string>
+    <string name="status_done">GIF 已生成，可以分享了！</string>
+    <string name="status_shared">已打开微信，请选择聊天转发</string>
+    <string name="status_share_failed">分享失败，请确保已安装微信</string>
+    <string name="status_no_text">提示：可只填顶部或底部文字</string>
+    <string name="wechat_not_found">未检测到微信，请先安装微信</string>
+    <string name="status_generate_failed">生成失败: %1$s</string>
+    <string name="status_generate_gif_first">请先生成 GIF</string>
+    <string name="load_image_failed">加载图片失败: %1$s</string>
+    <string name="load_image_failed_short">无法解码该图片</string>
+</resources>
